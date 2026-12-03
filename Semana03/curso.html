@@ -51,7 +51,64 @@
             </div>
         </section>
 
+        <section class="mt-4">
+            <h2>Horarios disponibles</h2>
+            <div class="border rounded-3 overflow-auto">
+                <table class="table table-striped mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Grupo</th>
+                            <th scope="col">Días</th>
+                            <th scope="col">Horario</th>
+                            <th scope="col">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Grupo A</th>
+                            <td>Lunes</td>
+                            <td>10:00 AM - 01:00 PM</td>
+                            <td><span class="badge text-bg-success">Disponible</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Grupo B</th>
+                            <td>Martes</td>
+                            <td>07:00 AM - 10:00 AM</td>
+                            <td><span class="badge text-bg-warning">Últimos 2 cupos</span></td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Grupo C</th>
+                            <td>Viernes</td>
+                            <td>05:00 PM - 08:00 PM</td>
+                            <td><span class="badge text-bg-danger">Agotado</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <button type="button" class="btn btn-primary mt-4" data-bs-toggle="modal" data-bs-target="#registerModal">Inscribirme Ahora!</button>
+
     </main>
+
+    <!-- Modal -->
+    <div class="modal fade" id="registerModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Registro</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Gracias por su interes, te contactaremos.
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Cerrar</button>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
     <script src="bootstrap-5.3.9-dist/js/bootstrap.min.js"></script>
 </body>
 
