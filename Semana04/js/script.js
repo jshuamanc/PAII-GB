@@ -43,5 +43,22 @@ console.log(textoA + textoB);
 console.log(textoB + 1);
 console.log(textoA + BLANCO + textoB);
 
-let nombreIngresado = prompt("Inrese su nombre: ");
-console.log(nombreIngresado);
+//let nombreIngresado = prompt("Inrese su nombre: ");
+//console.log(nombreIngresado);
+
+
+function saludar(nombre, apellido){
+    alert("Hola " + nombre+ " "+apellido);
+}
+
+//saludar("Jeiner","Huaman");
+//saludar("Ana","Aguilar");
+
+function sumar(numero1,numero2){
+    let factor =2;
+    return numero1+numero2*factor;
+}
+let a = 5;
+let b = 10;
+let suma = sumar(a,b);
+console.log("La suma ("+a+"+"+b+") es: "+suma);
