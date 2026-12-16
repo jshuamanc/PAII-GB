@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+
+<head>
+    <title>API Drag & Drop</title>
+    <style>
+        .contendor {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            height: 400px;
+        }
+
+        .zona {
+            width: 200px;
+            height: 200px;
+            border: 2px dashed #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #caja-arrastrable {
+            width: 100px;
+            height: 100px;
+            background-color: #3498db;
+            cursor: grab;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Drag & Drop</h1>
+    <div class="contendor">
+        <div class="zona" id="zona1">
+            <div id="caja-arrastrable" draggable="true"></div>
+        </div>
+        <div class="zona" id="zona2"></div>
+    </div>
+    <script src="dragdrop.js"></script>
+</body>
