@@ -1,0 +1,56 @@
+﻿@page
+@model RegistroAsistencias.Pages.AsistenciasModel
+@{
+    ViewData["Title"] = "Registro de Asistencias";
+}
+
+<div class="container mt-4">
+    <div class="justify-content-between align-items-center">
+        <div>
+            <h1>Registro de Asistencias</h1>
+            <small class="text-muted">Programación Aplicada II</small>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h3 class="card-title">Alumnos Registrados</h3>
+                </div>
+                <div class="card-body">
+                    <div class="border rounded-3 overflow-auto">
+                        <table class="table table-striped mb-0">
+                            <thead>
+                                <tr>
+                                    <th scope="col">#</th>
+                                    <th scope="col">Estudiante</th>
+                                    <th scope="col">Carrera</th>
+                                    <th scope="col">Hora de Registro</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @{
+                                    int numero = 0;
+                                }
+
+                                @foreach(var estudiante in AsistenciasModel.ListaAsistentes)
+                                {
+                                    <tr>
+                                        <th scope="row">@(numero+1)</th>
+                                        <td>@estudiante.Nombre</td>
+                                        <td>@estudiante.Carrera</td>
+                                        <td>@estudiante.Hora</td>
+                                    </tr>
+                                    numero++;
+                                }
+                                
+                                
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
